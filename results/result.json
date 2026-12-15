@@ -1,0 +1,16 @@
+{
+ "name": "gen_stylegan2ada",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "FD",
+ "value": 33.3276,
+ "chance": 584.4215,
+ "first10_loss": 2.83142,
+ "last10_loss": 1.80846,
+ "gpu_h": 0.002,
+ "gpu": "0",
+ "date": "2026-12-14 18:10",
+ "notes": "official NVlabs code, network-snapshot-000300.pkl, FD first/last snapshot [82.9, 33.3]"
+}
